@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kebijakan Privasi — Fir Fam Budget</title>
+<meta name="description" content="Kebijakan privasi Fir Fam Budget: data apa yang diakses, bagaimana disimpan, dan cara mencabut akses.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bar">
+  <span class="mark">Fir Fam</span>
+  <nav><a href="index.html">Beranda</a><a href="terms.html">Ketentuan</a></nav>
+</header>
+
+<main>
+  <h1>Kebijakan Privasi</h1>
+  <p class="updated">Berlaku sejak 6 Desember 2026 · Terakhir diperbarui 6 Desember 2026</p>
+
+  <section class="card">
+    <h2>1. Ringkasan</h2>
+    <p>Fir Fam Budget adalah alat pribadi untuk mencatat harga belanja dan menyusun rencana anggaran rumah tangga.
+       Aplikasi ini tidak menyediakan akun pengguna, tidak menampilkan iklan, dan tidak menjual atau membagikan
+       data ke pihak ketiga.</p>
+  </section>
+
+  <section class="card">
+    <h2>2. Data yang diakses</h2>
+    <p>Setelah Anda memberikan izin OAuth, aplikasi mengakses:</p>
+    <ul>
+      <li><strong>Google Spreadsheet</strong> (cakupan <code>spreadsheets</code>) — membaca dan menulis isi spreadsheet
+          yang Anda tentukan sendiri, berisi daftar barang, harga, toko, dan rencana belanja.</li>
+      <li><strong>File yang dibuat aplikasi</strong> (cakupan <code>drive.file</code>) — hanya file spreadsheet yang dibuat
+          oleh aplikasi ini. Aplikasi tidak dapat melihat atau mengubah file lain di Google Drive Anda.</li>
+    </ul>
+    <p>Aplikasi tidak mengakses Gmail, Kalender, Kontak, maupun file Drive lainnya.</p>
+  </section>
+
+  <section class="card">
+    <h2>3. Bagaimana data disimpan</h2>
+    <ul>
+      <li>Data belanja disimpan di Google Spreadsheet milik Anda. Anda tetap pemilik dan pengendali file tersebut.</li>
+      <li>Kredensial OAuth (token akses dan refresh token) disimpan secara lokal di komputer tempat aplikasi berjalan,
+          dengan izin file terbatas (hanya pemilik sistem yang dapat membacanya).</li>
+      <li>Tidak ada server milik pihak ketiga yang menyimpan salinan data belanja Anda.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>4. Berbagi data</h2>
+    <p>Tidak ada. Data tidak dijual, disewakan, tidak dipakai untuk periklanan, dan tidak dipakai untuk melatih model.
+       Data hanya berpindah antara komputer Anda dan Google API, langsung, tanpa perantara.</p>
+  </section>
+
+  <section class="card">
+    <h2>5. Penyimpanan dan penghapusan</h2>
+    <p>Data belanja tersimpan selama Anda menyimpannya di spreadsheet. Untuk menghapusnya: hapus isi spreadsheet atau
+       hapus file tersebut dari Google Drive Anda. Untuk menghentikan akses aplikasi:</p>
+    <ul>
+      <li>Buka <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>,
+          pilih aplikasi ini, lalu klik <em>Remove access</em>; atau</li>
+      <li>Hapus file token lokal di komputer Anda.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>6. Keamanan</h2>
+    <p>Token disimpan lokal dengan izin file terbatas. Akses dapat dicabut kapan saja dari halaman izin akun Google Anda.
+       Aplikasi tidak menyimpan kata sandi Google Anda dan tidak pernah menerima kredensial login Anda.</p>
+  </section>
+
+  <section class="card">
+    <h2>7. Anak-anak</h2>
+    <p>Aplikasi ini bukan layanan untuk anak-anak dan tidak dengan sengaja mengumpulkan data dari anak di bawah 13 tahun.</p>
+  </section>
+
+  <section class="card">
+    <h2>8. Perubahan kebijakan</h2>
+    <p>Jika kebijakan ini berubah, tanggal “terakhir diperbarui” di atas akan diubah dan versi terbaru akan
+       diterbitkan pada halaman ini.</p>
+  </section>
+
+  <section class="card">
+    <h2>9. Kontak</h2>
+    <p>Pertanyaan tentang privasi: <a href="mailto:CONTACT_EMAIL">CONTACT_EMAIL</a></p>
+  </section>
+</main>
+
+<footer>
+  <span>&copy; 2026 Fir Fam Budget</span>
+  <span><a href="index.html">Beranda</a> · <a href="terms.html">Ketentuan</a></span>
+</footer>
+</body>
+</html>
